@@ -2,12 +2,19 @@
 # fact = 0
 
 def factors(number):
-    i = 1
-    fact = 0
-    fact = number%i
-    # if fact == 1:
-    #     break
-    i += 1
+    i = 2
 
-factors(5)
-print(factors())
+    while number > 1:
+
+        if number%i == 0:
+            print(i)
+            number = number // i 
+
+        else:
+            i += 1
+
+num = int(input("Enter your number: "))
+print("Prime factores are: ")
+factors(num)
+
+
